@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Header Component</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="header.css" />
+  <link rel="stylesheet" href="formstyle.css" />
+  <link rel="stylesheet" href="form.js" />
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+
+      <!-- Logo -->
+      <a href="#" class="logo" aria-label="Home">
+        <span class="logo-mark">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <polygon points="14,2 26,22 2,22" stroke="currentColor" stroke-width="1.5" fill="none"/>
+            <circle cx="14" cy="15" r="3.5" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="logo-text">Verne<em>.</em></span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="#" class="nav-link active">Home</a></li>
+          <li class="has-dropdown">
+            <a href="#" class="nav-link">Work <span class="caret">↓</span></a>
+            <div class="dropdown">
+              <a href="#" class="drop-item">
+                <span class="drop-icon">◈</span>
+                <span>
+                  <strong>Projects</strong>
+                  <small>Selected case studies</small>
+                </span>
+              </a>
+              <a href="#" class="drop-item">
+                <span class="drop-icon">◇</span>
+                <span>
+                  <strong>Photography</strong>
+                  <small>Visual narratives</small>
+                </span>
+              </a>
+              <a href="#" class="drop-item">
+                <span class="drop-icon">◉</span>
+                <span>
+                  <strong>Motion</strong>
+                  <small>Film & animation</small>
+                </span>
+              </a>
+            </div>
+          </li>
+          <li><a href="#" class="nav-link">Studio</a></li>
+          <li><a href="#" class="nav-link">Journal</a></li>
+        </ul>
+      </nav>
+
+      <!-- Right Actions -->
+      <div class="header-actions">
+        <a href="#" class="action-link">Let's talk</a>
+        <button class="cta-btn" aria-label="Start a project">
+          <span>Start a project</span>
+          <span class="cta-arrow">→</span>
+        </button>
+
+        <!-- Mobile Burger -->
+        <button class="burger" id="burgerBtn" aria-label="Toggle menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <nav aria-label="Mobile navigation">
+        <ul class="mobile-links">
+          <li><a href="#" class="mob-link">Home</a></li>
+          <li><a href="#" class="mob-link">Work</a></li>
+          <li><a href="#" class="mob-link">Studio</a></li>
+          <li><a href="#" class="mob-link">Journal</a></li>
+          <li><a href="#" class="mob-link mob-cta">Start a project →</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <!-- Progress bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+  </header>
+
+  <div class="ambient">
+    <div class="blob blob-a"></div>
+    <div class="blob blob-b"></div>
+  </div>
+
+  <main class="page">
+
+    <!-- Left panel -->
+    <aside class="side">
+      <div class="side-content">
+        <div class="logo">✦ Studio</div>
+        <h1 class="side-title">Say<br><em>hello.</em></h1>
+        <p class="side-sub">We read every message and reply within one business day.</p>
+        <div class="side-divider"></div>
+        <address class="contact-info">
+          <a href="mailto:hello@studio.co">hello@studio.co</a>
+          <a href="tel:+18001234567">+1 800 123 4567</a>
+        </address>
+      </div>
+      <svg class="side-deco" viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="150" cy="150" r="120" stroke="currentColor" stroke-width="0.5" stroke-dasharray="4 8"/>
+        <circle cx="150" cy="150" r="80"  stroke="currentColor" stroke-width="0.5" stroke-dasharray="2 6"/>
+        <circle cx="150" cy="150" r="40"  stroke="currentColor" stroke-width="0.5"/>
+        <line x1="30"  y1="150" x2="270" y2="150" stroke="currentColor" stroke-width="0.5" stroke-dasharray="3 5"/>
+        <line x1="150" y1="30"  x2="150" y2="270" stroke="currentColor" stroke-width="0.5" stroke-dasharray="3 5"/>
+      </svg>
+    </aside>
+
+    <!-- Right panel -->
+    <section class="form-panel">
+      <div class="form-wrap">
+
+        <div class="form-header" id="formHeader">
+          <span class="step-label">Contact Form</span>
+          <h2>Get in touch</h2>
+        </div>
+
+        <form id="contactForm" novalidate>
+          <div class="field">
+            <input type="text" id="name" name="name" placeholder=" " required autocomplete="name"/>
+            <label for="name">Your Name</label>
+          </div>
+
+          <div class="field">
+            <input type="email" id="email" name="email" placeholder=" " required autocomplete="email"/>
+            <label for="email">Email Address</label>
+          </div>
+
+          <div class="field">
+            <textarea id="message" name="message" rows="5" placeholder=" " required></textarea>
+            <label for="message">Your Message</label>
+          </div>
+
+          <button type="submit" class="btn-submit" id="submitBtn">
+            <span class="btn-label">Send Message</span>
+            <span class="btn-icon">→</span>
+            <span class="btn-loader"></span>
+          </button>
+        </form>
+
+        <!-- Success -->
+        <div class="success" id="successState">
+          <div class="success-icon">✦</div>
+          <h3>Message sent!</h3>
+          <p>Thanks for reaching out. We'll get back to you soon.</p>
+          <button class="btn-reset" id="resetBtn">Send another →</button>
+        </div>
+      </div>
+    </section>
+
+  <!-- ========== SCRIPT ========== -->
+  <script>
+    // Scroll: sticky glass + progress bar
+    const header = document.getElementById('siteHeader');
+    const progress = document.getElementById('scrollProgress');
+
+    window.addEventListener('scroll', () => {
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+
+      progress.style.width = pct + '%';
+
+      if (scrollTop > 40) {
+        header.classList.add('scrolled');
+      } else {
+        header.classList.remove('scrolled');
+      }
+    }, { passive: true });
+
+    // Mobile menu
+    const burger = document.getElementById('burgerBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+
+    burger.addEventListener('click', () => {
+      const open = burger.getAttribute('aria-expanded') === 'true';
+      burger.setAttribute('aria-expanded', String(!open));
+      mobileMenu.setAttribute('aria-hidden', String(open));
+      burger.classList.toggle('open', !open);
+      mobileMenu.classList.toggle('open', !open);
+      document.body.classList.toggle('menu-open', !open);
+    });
+
+    // Close mobile menu on link click
+    document.querySelectorAll('.mob-link').forEach(link => {
+      link.addEventListener('click', () => {
+        burger.setAttribute('aria-expanded', 'false');
+        mobileMenu.setAttribute('aria-hidden', 'true');
+        burger.classList.remove('open');
+        mobileMenu.classList.remove('open');
+        document.body.classList.remove('menu-open');
+      });
+    });
+  </script>
+
+</body>
+</html>
+<script src="form.js"></script>
